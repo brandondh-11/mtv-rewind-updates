@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "notes": "New illustrated covers and featured banners for all 26 channels. Total Request Live (TRL) has been removed. Your other saved channels and music videos are still available.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.8.apk",
-  "size": 2301661,
-  "sha256": "e446eb6d6bf8a9ac62ef6beb845247d1b3435206edb9fb6991e240af0c987227"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "notes": "Eight channels now load original MTV artwork online and show title cards offline. The other 18 have simpler covers. Next and Previous reuse the player when possible. Rewind tries Vimeo first when both sources are available. YouTube may still display its title and logo.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.9.apk",
+  "size": 768664,
+  "sha256": "92b34fcfe0636db7b3dc169db2e2fca1eef7068217e33004ae8bba97f05b5583"
 }

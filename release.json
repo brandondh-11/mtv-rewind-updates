@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "notes": "MTV Rewind now checks for updates on launch and when you return. Choose Update now or Later, or check manually in Settings → Updates.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.6.apk",
-  "size": 1333232,
-  "sha256": "712fb933f3906cfad0983eeb946d3eb4e202a6d269e0c4f3db97229a2909d40e"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "notes": "12 new channels including 90s Alternative and 80s Hair Metal. Classic Shows removed. New checks for still images, audio tracks and clips. Replaced the 10,000 Maniacs album track. Consecutive YouTube songs reuse the player. YouTube may still show its title and logo.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.7.apk",
+  "size": 1333077,
+  "sha256": "61ff5d7389c23a0359d651bd074d297f9389f1aa9785d128442dedf97fb5d77b"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "notes": "Eight channels now load original MTV artwork online and show title cards offline. The other 18 have simpler covers. Next and Previous reuse the player when possible. Rewind tries Vimeo first when both sources are available. YouTube may still display its title and logo.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.9.apk",
-  "size": 768664,
-  "sha256": "92b34fcfe0636db7b3dc169db2e2fca1eef7068217e33004ae8bba97f05b5583"
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "notes": "Official artwork for Headbangers Ball, 120 Minutes and six other MTV channels now fills each channel card edge to edge. Images are centered and cropped as needed to avoid stretching.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.10.apk",
+  "size": 768680,
+  "sha256": "cfeb61cfb4b55b4e688cd0073b540371ed46775d7c341682c4e5dd40eb39e0ce"
 }

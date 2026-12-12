@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "notes": "Official artwork for Headbangers Ball, 120 Minutes and six other MTV channels now fills each channel card edge to edge. Images are centered and cropped as needed to avoid stretching.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.10.apk",
-  "size": 768680,
-  "sha256": "cfeb61cfb4b55b4e688cd0073b540371ed46775d7c341682c4e5dd40eb39e0ce"
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "notes": "New channels include 80s Power Ballads, 90s Hard Rock, 90s Pop and MTV Vault. Pin and reorder channels in Channels → Edit channels. Switch with CH − and CH +, report bad videos, and enjoy fewer artist repeats. Optional MTV bumpers and retro credits are on by default. Credits can look up album titles through Apple. Updated Yo! MTV Raps and Rock Block artwork.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.11.apk",
+  "size": 1206484,
+  "sha256": "6281b5959fd316062bbde89cc4f9fc50d0f654250ba7806bb46fd43f8a34b2b3"
 }

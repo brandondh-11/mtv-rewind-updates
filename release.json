@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "notes": "Favorites now has a red heart in the main navigation. The player star moves to the upper right, with the channel and report buttons removed. TV remote channel keys still work. Music Trivia has been removed from Settings and playback.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.13.apk",
-  "size": 1610880,
-  "sha256": "ab61108707eb1836330c53afcc45e1e543b7fc7229cfc2717c04731ed02bfd8c"
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "notes": "The player now matches the red heart and Favorites label on the main page. Use Favorites in the upper right to save or remove a video. A checkmark shows when it is saved. The on-screen channel and report buttons and Music Trivia are gone.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.14.apk",
+  "size": 1610709,
+  "sha256": "42712d6b044faeccfb71542ebf10a9fa38db7234fdbec97864c07455fa1b65d3"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "notes": "My Favorites replaces My List and the duplicate Favorites channel. Random All stays at the top. Five illustrated Specials include Top of the Charts with 22 MTV year-end countdowns and clearly marked gaps. The MTV Movie Awards and Video Music Awards archives list recordings oldest first.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.12.apk",
-  "size": 1611217,
-  "sha256": "0532f64c65a4edd6b4c9c896bd852a9b2068685556b7a918e1ec3e1f3bac5a88"
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "notes": "Favorites now has a red heart in the main navigation. The player star moves to the upper right, with the channel and report buttons removed. TV remote channel keys still work. Music Trivia has been removed from Settings and playback.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.13.apk",
+  "size": 1610880,
+  "sha256": "ab61108707eb1836330c53afcc45e1e543b7fc7229cfc2717c04731ed02bfd8c"
 }

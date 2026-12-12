@@ -1,0 +1,9 @@
+{
+  "packageName": "app.rewind.music",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "notes": "MTV Rewind now checks for updates on launch and when you return. Choose Update now or Later, or check manually in Settings → Updates.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.6.apk",
+  "size": 1333232,
+  "sha256": "712fb933f3906cfad0983eeb946d3eb4e202a6d269e0c4f3db97229a2909d40e"
+}

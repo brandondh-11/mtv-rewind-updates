@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "notes": "New channels include 80s Power Ballads, 90s Hard Rock, 90s Pop and MTV Vault. Pin and reorder channels in Channels → Edit channels. Switch with CH − and CH +, report bad videos, and enjoy fewer artist repeats. Optional MTV bumpers and retro credits are on by default. Credits can look up album titles through Apple. Updated Yo! MTV Raps and Rock Block artwork.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.11.apk",
-  "size": 1206484,
-  "sha256": "6281b5959fd316062bbde89cc4f9fc50d0f654250ba7806bb46fd43f8a34b2b3"
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "notes": "My Favorites replaces My List and the duplicate Favorites channel. Random All stays at the top. Five illustrated Specials include Top of the Charts with 22 MTV year-end countdowns and clearly marked gaps. The MTV Movie Awards and Video Music Awards archives list recordings oldest first.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.12.apk",
+  "size": 1611217,
+  "sha256": "0532f64c65a4edd6b4c9c896bd852a9b2068685556b7a918e1ec3e1f3bac5a88"
 }

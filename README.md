@@ -1,14 +1,14 @@
 # MTV Rewind for Android
 
-**[Download MTV Rewind 1.0.36 (2.66 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.36.apk)**
+**[Download MTV Rewind 1.0.37 (2.68 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.37.apk)**
 
 Install this APK over your existing copy to keep your favorites. It works on Android TV, phones, foldables and tablets.
 
-Restored the direct MTV logo image for Android launchers that displayed the default robot. Standard and round icons now use the same artwork.
+Updated the MTV icon with a dark edge-to-edge background and a transparent logo layer to remove the white surround on Android launchers.
 
 ## Updates
 
-Version 1.0.36 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
+Version 1.0.37 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
 
 If you have version 1.0.4 and want to check from the app, enter the address below in **Settings → Updates** and choose **Save & check**. If the TV has no browser, install the APK above once.
 
@@ -17,7 +17,7 @@ If you have version 1.0.4 and want to check from the app, enter the address belo
 ## Verify the download
 
 - Android package `app.rewind.music`
-- Version 1.0.36 · build 37
-- APK SHA-256 `9606206b48259412987d7e21f823c2241a69d4228ec63ed53234a5dfca652eb2`
+- Version 1.0.37 · build 38
+- APK SHA-256 `38500879e854bec91bd89af5a9b54c6375f3ed1359a5d5b7e28e758269180c45`
 
 Unofficial personal player. No video files are hosted in this repository.

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "notes": "The player now puts Full screen directly left of Play/Pause and Favorites directly right. Switch between fit and fill without restarting a video. Both direct and embedded videos use the same bottom controls.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.22.apk",
-  "size": 1640177,
-  "sha256": "d26642592cfa65651b053ba855b7d3bbde4aeb1f4fb8d1689b9c8419cd4e53ea"
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "notes": "Previous and Next now have text labels on all screens. Compact cards show more channels per row. Browse Music channels, Specials, Decades & genres, then Time Machine with new artwork for each decade.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.23.apk",
+  "size": 1753950,
+  "sha256": "8a667ae7328836ef9e76a9bdb9a497f1c07e04bce3d9d2b9504b9acf9fb4f6b8"
 }

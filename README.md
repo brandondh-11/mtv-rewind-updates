@@ -1,14 +1,14 @@
 # MTV Rewind for Android
 
-**[Download MTV Rewind 1.0.22 (1.64 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.22.apk)**
+**[Download MTV Rewind 1.0.23 (1.75 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.23.apk)**
 
 Install this APK over your existing copy to keep your favorites. It works on Android TV, phones, foldables and tablets.
 
-The player now puts Full screen directly left of Play/Pause and Favorites directly right. Switch between fit and fill without restarting a video. Both direct and embedded videos use the same bottom controls.
+Previous and Next now have text labels on all screens. Compact cards show more channels per row. Browse Music channels, Specials, Decades & genres, then Time Machine with new artwork for each decade.
 
 ## Updates
 
-Version 1.0.22 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
+Version 1.0.23 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
 
 If you have version 1.0.4 and want to check from the app, enter the address below in **Settings → Updates** and choose **Save & check**. If the TV has no browser, install the APK above once.
 
@@ -17,7 +17,7 @@ If you have version 1.0.4 and want to check from the app, enter the address belo
 ## Verify the download
 
 - Android package `app.rewind.music`
-- Version 1.0.22 · build 23
-- APK SHA-256 `d26642592cfa65651b053ba855b7d3bbde4aeb1f4fb8d1689b9c8419cd4e53ea`
+- Version 1.0.23 · build 24
+- APK SHA-256 `8a667ae7328836ef9e76a9bdb9a497f1c07e04bce3d9d2b9504b9acf9fb4f6b8`
 
 Unofficial personal player. No video files are hosted in this repository.

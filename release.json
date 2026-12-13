@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "notes": "The Rewind splash between videos lasts five seconds and no longer shows a progress bar. Long presses and right-clicks on the video no longer open the browser menu.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.30.apk",
-  "size": 2646440,
-  "sha256": "f6ada4d0004ccda48b100a3d940a879c6d82f31ef9a00e8be8280f5ac74ee962"
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "notes": "All 29 music channels now appear together, with Favorites first and new category cards. TV remote navigation stays in the same column. This update also improves the 4K startup animation, adds a dark adaptive icon and makes Up next artist and song titles larger.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.31.apk",
+  "size": 2668247,
+  "sha256": "981640dd7f7e59bbee59864d4cf20c87dce2726699df49f4ddb978388f4d7804"
 }

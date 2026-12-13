@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "notes": "Added 17 Video Music Awards and 8 Movie Awards ceremonies. Find 47 years of awards shows under Specials, oldest first. Rewind can now play long Internet Archive recordings and try another copy of the same ceremony when available. Broadcasts may contain edits or commercials.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.19.apk",
-  "size": 1634828,
-  "sha256": "adcedecf829d66adb8a70ccd47ad49800848a201d9c07b468c0f6c6946442804"
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "notes": "Corrected channel assignments for 3,052 videos. Headbangers Ball, Yo! MTV Raps and The Slow Jam have tighter rotations. Searching for a channel by name now gives you its own playlist. All 6,455 videos remain available in The Mix.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.20.apk",
+  "size": 1637828,
+  "sha256": "ff1a79348d59f6184f4dc31e7dd5302678ac0459ca473ab67b96f98810ab6dcf"
 }

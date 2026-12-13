@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "notes": "Explore the new Mixtape design and animated rewind cassette. Press Left or Right while watching or double-tap either side of the video to seek 15 seconds. The player stays black until playback starts. Removed five Los Fabulosos Cadillacs videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.25.apk",
-  "size": 2687873,
-  "sha256": "bc943733df9c4f1f4ee6873a5e082d2127de68a208245e57b71821d99219ce8c"
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "notes": "Tap the picture to show or hide controls without opening Up next. Double-tap either side to seek. The catalog has been screened for English-language recordings. Search for Unplugged to see five full shows and 80 individual performances.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.26.apk",
+  "size": 2646705,
+  "sha256": "11696710160e2243df0805c2a4ac4b38156e3041b5983c8c324f914d32422fd3"
 }

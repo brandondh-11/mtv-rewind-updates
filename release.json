@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 34,
-  "versionName": "1.0.33",
-  "notes": "120 Minutes, Yo! MTV Raps, Headbangers Ball and MTV Unplugged now use show-specific playlists. Added 30 classic hip-hop videos to the rotation. Search by genre for the broader catalog.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.33.apk",
-  "size": 2674078,
-  "sha256": "9c146e31204e6b2027969c30dfc6ecb78684ea8c1921280435df1bda4ff834b1"
+  "versionCode": 35,
+  "versionName": "1.0.34",
+  "notes": "Faster direct video starts and shorter waits for slow archive searches. Fixed repeated remote commands, channel filter focus, paused seeking and Favorites refresh.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.34.apk",
+  "size": 2674405,
+  "sha256": "7123f67439d1874301155d218bbc47d1e92ccdc2c7cb0511df19b2929357c80d"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 36,
-  "versionName": "1.0.35",
-  "notes": "Rebuilt the MTV launcher icon for standard, round and themed Android icons. Added explicit launcher artwork and a second TV banner size.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.35.apk",
-  "size": 2683508,
-  "sha256": "67dcb545cdb30d9ba0e9b1fec94cddb5ab920aabdcf0554fbe4e04b3fe9a313b"
+  "versionCode": 37,
+  "versionName": "1.0.36",
+  "notes": "Restored the direct MTV logo image for Android launchers that displayed the default robot. Standard and round icons now use the same artwork.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.36.apk",
+  "size": 2662027,
+  "sha256": "9606206b48259412987d7e21f823c2241a69d4228ec63ed53234a5dfca652eb2"
 }

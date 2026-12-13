@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "notes": "Corrected channel assignments for 3,052 videos. Headbangers Ball, Yo! MTV Raps and The Slow Jam have tighter rotations. Searching for a channel by name now gives you its own playlist. All 6,455 videos remain available in The Mix.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.20.apk",
-  "size": 1637828,
-  "sha256": "ff1a79348d59f6184f4dc31e7dd5302678ac0459ca473ab67b96f98810ab6dcf"
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "notes": "Turn on Fill screen in Settings under Playback to zoom without stretching. Choose Classic 4:3 for older videos with black bars. The player heart now shows an outline until you save a video, then turns solid red.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.21.apk",
+  "size": 1639790,
+  "sha256": "f8b28ebe11b99ddbeb2143404174846abaa16893fde71ecf236ba88c7ed99419"
 }

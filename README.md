@@ -1,14 +1,14 @@
 # MTV Rewind for Android
 
-**[Download MTV Rewind 1.0.16 (1.62 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.16.apk)**
+**[Download MTV Rewind 1.0.17 (1.63 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.17.apk)**
 
 Install this APK over your existing copy to keep your favorites. It works on Android TV, phones, foldables and tablets.
 
-Rewind plays direct videos first with its own full-screen controls. Try five videos or add your own links in Settings under Direct videos. Internet Archive matching looks up the artist and title and can be turned off. YouTube and Vimeo remain available as fallbacks.
+Favorites now appears once at the top of Home. Save channels with the hearts under Channels > Edit channels. Home artwork, search and Random All load faster. Fixed remote focus, Back navigation, rotation and playback delays with alternate videos.
 
 ## Updates
 
-Version 1.0.16 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
+Version 1.0.17 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
 
 If you have version 1.0.4 and want to check from the app, enter the address below in **Settings → Updates** and choose **Save & check**. If the TV has no browser, install the APK above once.
 
@@ -17,7 +17,7 @@ If you have version 1.0.4 and want to check from the app, enter the address belo
 ## Verify the download
 
 - Android package `app.rewind.music`
-- Version 1.0.16 · build 17
-- APK SHA-256 `494abec22e26765c0f2c2eb9878dd33ca52d980374eeabd01e5a37a7840d6ac7`
+- Version 1.0.17 · build 18
+- APK SHA-256 `5c594824ba1cac9a7d043726524b6c68709269a3a250c1f2886bc1c0ad73cd42`
 
 Unofficial personal player. No video files are hosted in this repository.

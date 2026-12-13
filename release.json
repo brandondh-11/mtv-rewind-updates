@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "notes": "Rewind plays direct videos first with its own full-screen controls. Try five videos or add your own links in Settings under Direct videos. Internet Archive matching looks up the artist and title and can be turned off. YouTube and Vimeo remain available as fallbacks.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.16.apk",
-  "size": 1616396,
-  "sha256": "494abec22e26765c0f2c2eb9878dd33ca52d980374eeabd01e5a37a7840d6ac7"
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "notes": "Favorites now appears once at the top of Home. Save channels with the hearts under Channels > Edit channels. Home artwork, search and Random All load faster. Fixed remote focus, Back navigation, rotation and playback delays with alternate videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.17.apk",
+  "size": 1633352,
+  "sha256": "5c594824ba1cac9a7d043726524b6c68709269a3a250c1f2886bc1c0ad73cd42"
 }

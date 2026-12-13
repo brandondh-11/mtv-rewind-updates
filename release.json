@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "notes": "Favorites now appears once at the top of Home. Save channels with the hearts under Channels > Edit channels. Home artwork, search and Random All load faster. Fixed remote focus, Back navigation, rotation and playback delays with alternate videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.17.apk",
-  "size": 1633352,
-  "sha256": "5c594824ba1cac9a7d043726524b6c68709269a3a250c1f2886bc1c0ad73cd42"
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "notes": "Random All is now a shuffle icon beside Play channel. Select the crossed arrows to shuffle the full music catalog.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.18.apk",
+  "size": 1633520,
+  "sha256": "283f666bef7c3e431d99da113e98a11bc48f5c97f0588d88e4c9e5910b856032"
 }

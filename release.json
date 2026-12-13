@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 33,
-  "versionName": "1.0.32",
-  "notes": "Music channels are grouped by decade from the 1980s through the 2020s. Favorites and pinned channels stay first. Channel Up and Down follow the new lineup.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.32.apk",
-  "size": 2668513,
-  "sha256": "96e59c8047e9582462bcbea2b166d5f373bc8f8639b9e9fb07f99baa5d5bb032"
+  "versionCode": 34,
+  "versionName": "1.0.33",
+  "notes": "120 Minutes, Yo! MTV Raps, Headbangers Ball and MTV Unplugged now use show-specific playlists. Added 30 classic hip-hop videos to the rotation. Search by genre for the broader catalog.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.33.apk",
+  "size": 2674078,
+  "sha256": "9c146e31204e6b2027969c30dfc6ecb78684ea8c1921280435df1bda4ff834b1"
 }

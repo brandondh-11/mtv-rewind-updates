@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "notes": "Time Machine now shows one decade at a time. Choose a decade at the top, then select a year to shuffle its music videos. Each year has new artwork and a video count. Back returns to your selected year.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.24.apk",
-  "size": 2087268,
-  "sha256": "610ba2fb2f75be10e6ad4fc8412f5a8480ec96e081fc4c7801cd4ef5359f5b8d"
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "notes": "Explore the new Mixtape design and animated rewind cassette. Press Left or Right while watching or double-tap either side of the video to seek 15 seconds. The player stays black until playback starts. Removed five Los Fabulosos Cadillacs videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.25.apk",
+  "size": 2687873,
+  "sha256": "bc943733df9c4f1f4ee6873a5e082d2127de68a208245e57b71821d99219ce8c"
 }

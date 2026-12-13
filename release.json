@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "notes": "Favorites is now the first channel under All and Music channels. Select the heart card to shuffle your saved music videos. Your pinned channels follow it.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.27.apk",
-  "size": 2647116,
-  "sha256": "dbf32562bbb684e82132e3814a550d819fa84eb598fdb05f0161dfc006c31d9c"
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "notes": "All channel cards now share the same size, artwork proportions and label layout on each device. The Rewind transition between videos lasts four seconds.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.28.apk",
+  "size": 2646046,
+  "sha256": "29f1d84c8eb073392ff7ddbf0696159b02a34783cdbaf5d4e069072ec99e953b"
 }

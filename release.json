@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "notes": "Previous and Next now have text labels on all screens. Compact cards show more channels per row. Browse Music channels, Specials, Decades & genres, then Time Machine with new artwork for each decade.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.23.apk",
-  "size": 1753950,
-  "sha256": "8a667ae7328836ef9e76a9bdb9a497f1c07e04bce3d9d2b9504b9acf9fb4f6b8"
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "notes": "Time Machine now shows one decade at a time. Choose a decade at the top, then select a year to shuffle its music videos. Each year has new artwork and a video count. Back returns to your selected year.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.24.apk",
+  "size": 2087268,
+  "sha256": "610ba2fb2f75be10e6ad4fc8412f5a8480ec96e081fc4c7801cd4ef5359f5b8d"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 19,
-  "versionName": "1.0.18",
-  "notes": "Random All is now a shuffle icon beside Play channel. Select the crossed arrows to shuffle the full music catalog.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.18.apk",
-  "size": 1633520,
-  "sha256": "283f666bef7c3e431d99da113e98a11bc48f5c97f0588d88e4c9e5910b856032"
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "notes": "Added 17 Video Music Awards and 8 Movie Awards ceremonies. Find 47 years of awards shows under Specials, oldest first. Rewind can now play long Internet Archive recordings and try another copy of the same ceremony when available. Broadcasts may contain edits or commercials.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.19.apk",
+  "size": 1634828,
+  "sha256": "adcedecf829d66adb8a70ccd47ad49800848a201d9c07b468c0f6c6946442804"
 }

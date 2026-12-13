@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "notes": "All 29 music channels now appear together, with Favorites first and new category cards. TV remote navigation stays in the same column. This update also improves the 4K startup animation, adds a dark adaptive icon and makes Up next artist and song titles larger.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.31.apk",
-  "size": 2668247,
-  "sha256": "981640dd7f7e59bbee59864d4cf20c87dce2726699df49f4ddb978388f4d7804"
+  "versionCode": 33,
+  "versionName": "1.0.32",
+  "notes": "Music channels are grouped by decade from the 1980s through the 2020s. Favorites and pinned channels stay first. Channel Up and Down follow the new lineup.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.32.apk",
+  "size": 2668513,
+  "sha256": "96e59c8047e9582462bcbea2b166d5f373bc8f8639b9e9fb07f99baa5d5bb032"
 }

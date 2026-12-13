@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 35,
-  "versionName": "1.0.34",
-  "notes": "Faster direct video starts and shorter waits for slow archive searches. Fixed repeated remote commands, channel filter focus, paused seeking and Favorites refresh.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.34.apk",
-  "size": 2674405,
-  "sha256": "7123f67439d1874301155d218bbc47d1e92ccdc2c7cb0511df19b2929357c80d"
+  "versionCode": 36,
+  "versionName": "1.0.35",
+  "notes": "Rebuilt the MTV launcher icon for standard, round and themed Android icons. Added explicit launcher artwork and a second TV banner size.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.35.apk",
+  "size": 2683508,
+  "sha256": "67dcb545cdb30d9ba0e9b1fec94cddb5ab920aabdcf0554fbe4e04b3fe9a313b"
 }

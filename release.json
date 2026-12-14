@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 48,
-  "versionName": "1.0.47",
-  "notes": "The opening title uses the same artist, song and year shown with playback controls. It fades after seven seconds. Includes the Rewind Player framing and YouTube filter settings.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.47.apk",
-  "size": 2768805,
-  "sha256": "df0c2faca3ba98c2dcb7e74c5606de3d8e538b1b2908ab4f97d691d0adea4c17"
+  "versionCode": 49,
+  "versionName": "1.0.48",
+  "notes": "Added 36 festival videos including Woodstock 1969, 1994 and 1999. Artist covers use video stills. Updated the YouTube filter to hide the fading play and pause icons.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.48.apk",
+  "size": 2770370,
+  "sha256": "9bd62433eb1051c8ab233c9639ac9124b79a4e3434f6b75afe58dd67faf1439f"
 }

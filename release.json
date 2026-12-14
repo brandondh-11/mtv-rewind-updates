@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 58,
-  "versionName": "1.0.57",
-  "notes": "Artist previews stay cached for faster scrolling. More distinct genre colors, smoother favorites, improved remote navigation and playback recovery.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.57.apk",
-  "size": 2853237,
-  "sha256": "17b981f2d34ff41ae081b9bb0741a1c40258eff92ba8421d85adfdc9d6d004bb"
+  "versionCode": 59,
+  "versionName": "1.0.58",
+  "notes": "Separate 00s, 2010s and 2020s channels. Adds 343 music videos, 40 artist pages, 14 festivals and stronger end-card filtering without trimming playback.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.58.apk",
+  "size": 2872382,
+  "sha256": "e80aa54ce6db5f1adc3ba6388849b81f098c29ffa3961b75b08a78a2991eed45"
 }

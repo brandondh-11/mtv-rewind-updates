@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 55,
-  "versionName": "1.0.54",
-  "notes": "Shield startup recovery. Restores the Android player from 1.0.52 and checks two update sources. Keeps the 282 added videos and A-Z remote controls. Audio leveling is limited to compatible direct files.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.54.apk",
-  "size": 2845537,
-  "sha256": "ef1dfd1545f9790c53aa82623d0ec0afae13615d91bc669e63beb27edf931225"
+  "versionCode": 56,
+  "versionName": "1.0.55",
+  "notes": "Artist Channel opens with built-in artwork, preloads photos and color-codes 15 genres. Favorites now sits beside Channels. Hold Left or Right on the progress bar to seek smoothly. Two Pearl Jam videos use a clean outro with uninterrupted audio when end-screen filtering is on.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.55.apk",
+  "size": 2847353,
+  "sha256": "73a47b558265fe6705aed4b30ab1c08c306e697fb93962697b7f9cbcfe067824"
 }

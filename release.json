@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 49,
-  "versionName": "1.0.48",
-  "notes": "Added 36 festival videos including Woodstock 1969, 1994 and 1999. Artist covers use video stills. Updated the YouTube filter to hide the fading play and pause icons.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.48.apk",
-  "size": 2770370,
-  "sha256": "9bd62433eb1051c8ab233c9639ac9124b79a4e3434f6b75afe58dd67faf1439f"
+  "versionCode": 50,
+  "versionName": "1.0.49",
+  "notes": "Added 48 artist channels including Hootie & the Blowfish, Better Than Ezra and The Black Crowes. Video counts are now in the top left of the cover and genres appear below artist names.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.49.apk",
+  "size": 2779443,
+  "sha256": "db9977ca509751047f46ef6aa186851cb3e8387776facaeda815f28448a4dd15"
 }

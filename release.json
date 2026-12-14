@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 45,
-  "versionName": "1.0.44",
-  "notes": "Artist cards and featured artists now show video counts without genre badges. The transparent A–Z index highlights the selected letter in yellow.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.44.apk",
-  "size": 2764174,
-  "sha256": "dc915c051939cc4c7348f656a5fe57abd18d49f5b7a5be55449dfb7fbf8e09fb"
+  "versionCode": 48,
+  "versionName": "1.0.47",
+  "notes": "The opening title uses the same artist, song and year shown with playback controls. It fades after seven seconds. Includes the Rewind Player framing and YouTube filter settings.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.47.apk",
+  "size": 2768805,
+  "sha256": "df0c2faca3ba98c2dcb7e74c5606de3d8e538b1b2908ab4f97d691d0adea4c17"
 }

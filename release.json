@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 38,
-  "versionName": "1.0.37",
-  "notes": "Updated the MTV icon with a dark edge-to-edge background and a transparent logo layer to remove the white surround on Android launchers.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.37.apk",
-  "size": 2677317,
-  "sha256": "38500879e854bec91bd89af5a9b54c6375f3ed1359a5d5b7e28e758269180c45"
+  "versionCode": 39,
+  "versionName": "1.0.38",
+  "notes": "Artist Channel lists artists with at least five available music videos. Pick an artist for a fresh shuffle. During playback, press Right for the next video or Left for the previous one.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.38.apk",
+  "size": 2683841,
+  "sha256": "03701314aec8a66c613db7f1009b95e64c5f50ce1cb8074b9aa7dca15036f623"
 }

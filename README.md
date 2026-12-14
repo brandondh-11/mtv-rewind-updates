@@ -1,14 +1,14 @@
 # MTV Rewind for Android
 
-**[Download MTV Rewind 1.0.37 (2.68 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.37.apk)**
+**[Download MTV Rewind 1.0.38 (2.68 MB)](https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.38.apk)**
 
 Install this APK over your existing copy to keep your favorites. It works on Android TV, phones, foldables and tablets.
 
-Updated the MTV icon with a dark edge-to-edge background and a transparent logo layer to remove the white surround on Android launchers.
+Artist Channel lists artists with at least five available music videos. Pick an artist for a fresh shuffle. During playback, press Right for the next video or Left for the previous one.
 
 ## Updates
 
-Version 1.0.37 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
+Version 1.0.38 checks for new releases automatically. Choose **Update now** or **Later** when prompted. You can also go to **Settings → Updates → Check now**. Android asks for confirmation before installing.
 
 If you have version 1.0.4 and want to check from the app, enter the address below in **Settings → Updates** and choose **Save & check**. If the TV has no browser, install the APK above once.
 
@@ -17,7 +17,7 @@ If you have version 1.0.4 and want to check from the app, enter the address belo
 ## Verify the download
 
 - Android package `app.rewind.music`
-- Version 1.0.37 · build 38
-- APK SHA-256 `38500879e854bec91bd89af5a9b54c6375f3ed1359a5d5b7e28e758269180c45`
+- Version 1.0.38 · build 39
+- APK SHA-256 `03701314aec8a66c613db7f1009b95e64c5f50ce1cb8074b9aa7dca15036f623`
 
 Unofficial personal player. No video files are hosted in this repository.

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 43,
-  "versionName": "1.0.42",
-  "notes": "Explore 634 artist channels with an A–Z slider and full-card focus. Festivals includes 99 sets across four channels. Featured artists and channels crossfade every 15 seconds. Expanded HD and uncensored video choices.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.42.apk",
-  "size": 2764214,
-  "sha256": "aef27fcf6ab60c0c16dbd9ac62476b3712852e95b4b5df6eee1c47bf42982774"
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "notes": "Artist cards and featured artists now show video counts without genre badges. The transparent A–Z index highlights the selected letter in yellow.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.44.apk",
+  "size": 2764174,
+  "sha256": "dc915c051939cc4c7348f656a5fe57abd18d49f5b7a5be55449dfb7fbf8e09fb"
 }

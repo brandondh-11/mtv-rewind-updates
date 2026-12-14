@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 39,
-  "versionName": "1.0.38",
-  "notes": "Artist Channel lists artists with at least five available music videos. Pick an artist for a fresh shuffle. During playback, press Right for the next video or Left for the previous one.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.38.apk",
-  "size": 2683841,
-  "sha256": "03701314aec8a66c613db7f1009b95e64c5f50ce1cb8074b9aa7dca15036f623"
+  "versionCode": 40,
+  "versionName": "1.0.39",
+  "notes": "Home now alternates featured artists and channels. Choose Play artist to shuffle just that artist’s videos. Tool joins Artist Channel with eight music videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.39.apk",
+  "size": 2685216,
+  "sha256": "bc48a6c52e15030cded7a4ddaf2fc05fd73d40940a24591d1d9722ade77ec26b"
 }

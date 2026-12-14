@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 61,
-  "versionName": "1.0.60",
-  "notes": "111 additions, six artist channels, 2010s and festival art, animated A-Z, rotation, VEVO overlay filters, improved direct audio leveling and source quality selection.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.60.apk",
-  "size": 2881768,
-  "sha256": "8ad0d3dcb7bb3726d45c26d48ea05fd9bb8a14c276fdbb5b88f99c0d5500a8b1"
+  "versionCode": 62,
+  "versionName": "1.0.61",
+  "notes": "Live TV guide and channel surfing, custom mixes, editable Home, new artist and player controls, signed catalog updates, album and voice search.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.61.apk",
+  "size": 2894224,
+  "sha256": "509e80f3d2f5e13f7cbf699ad8877a88aba9ada170561d7654e4fb1aa0c5ffdc"
 }

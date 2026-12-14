@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 40,
-  "versionName": "1.0.39",
-  "notes": "Home now alternates featured artists and channels. Choose Play artist to shuffle just that artist’s videos. Tool joins Artist Channel with eight music videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.39.apk",
-  "size": 2685216,
-  "sha256": "bc48a6c52e15030cded7a4ddaf2fc05fd73d40940a24591d1d9722ade77ec26b"
+  "versionCode": 42,
+  "versionName": "1.0.41",
+  "notes": "Explore 563 artist channels, including expanded Michael Jackson, Madonna and Prince playlists. Search now finds more artist videos. Station bumpers play through automatically.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.41.apk",
+  "size": 2736067,
+  "sha256": "cb6c4bf92d55c77c1a1657bb65b7c0c8e7dfb8737b9663cf91516a421a8eeff3"
 }

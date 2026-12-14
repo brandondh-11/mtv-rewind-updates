@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 54,
-  "versionName": "1.0.53",
-  "notes": "Added 282 videos across 225 artist channels. TV navigation starts on A. Press Left to open the first artist under the selected letter. Improved end-card filtering and added automatic audio leveling for supported videos.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.53.apk",
-  "size": 2855160,
-  "sha256": "963e6fc2797ebd58c6a23c5c72c0e8858558041454e7c40f60c205793172aa4e"
+  "versionCode": 55,
+  "versionName": "1.0.54",
+  "notes": "Shield startup recovery. Restores the Android player from 1.0.52 and checks two update sources. Keeps the 282 added videos and A-Z remote controls. Audio leveling is limited to compatible direct files.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.54.apk",
+  "size": 2845537,
+  "sha256": "ef1dfd1545f9790c53aa82623d0ec0afae13615d91bc669e63beb27edf931225"
 }

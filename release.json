@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 56,
-  "versionName": "1.0.55",
-  "notes": "Artist Channel opens with built-in artwork, preloads photos and color-codes 15 genres. Favorites now sits beside Channels. Hold Left or Right on the progress bar to seek smoothly. Two Pearl Jam videos use a clean outro with uninterrupted audio when end-screen filtering is on.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.55.apk",
-  "size": 2847353,
-  "sha256": "73a47b558265fe6705aed4b30ab1c08c306e697fb93962697b7f9cbcfe067824"
+  "versionCode": 57,
+  "versionName": "1.0.56",
+  "notes": "Random All and Search now sit beside Favorites. YouTube end-card filtering applies across videos and preserves the original ending on both Pearl Jam tracks.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.56.apk",
+  "size": 2850797,
+  "sha256": "c4b568eacb7702675196ce1a2f9642e1c723c03a85e886dead224db696ede050"
 }

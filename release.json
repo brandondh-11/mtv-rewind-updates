@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 52,
-  "versionName": "1.0.51",
-  "notes": "Added 29 artist channels and expanded 534 existing channels with 1,153 new videos. Browse 711 artists, including Johnny Cash, Anthrax, Wilco and A Perfect Circle.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.51.apk",
-  "size": 2817254,
-  "sha256": "7f26b08dad721f5cc921f59a72b1a6e20d27d2c657d4368e812f5631f4ee412c"
+  "versionCode": 53,
+  "versionName": "1.0.52",
+  "notes": "Added 74 artist channels and 515 videos, including 10 additions to Rock Block. Browse 785 artists including Faith No More, Sonic Youth, The Roots and Turnpike Troubadours.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.52.apk",
+  "size": 2834469,
+  "sha256": "8484b95df434fcebe10253a367c36a2fc252765a4942981cc9d0f6fdf68a9d36"
 }

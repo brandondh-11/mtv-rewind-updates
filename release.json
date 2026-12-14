@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 59,
-  "versionName": "1.0.58",
-  "notes": "Separate 00s, 2010s and 2020s channels. Adds 343 music videos, 40 artist pages, 14 festivals and stronger end-card filtering without trimming playback.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.58.apk",
-  "size": 2872382,
-  "sha256": "e80aa54ce6db5f1adc3ba6388849b81f098c29ffa3961b75b08a78a2991eed45"
+  "versionCode": 60,
+  "versionName": "1.0.59",
+  "notes": "Shorter decade labels, Rap by decade from the 80s to today, 501 artist videos added to rotation and 23 catalog corrections.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.59.apk",
+  "size": 2875044,
+  "sha256": "6bfea4b111a47cb684b50d2083f38683c0d8bcae64b8a8293bed9b3b8b3fea42"
 }

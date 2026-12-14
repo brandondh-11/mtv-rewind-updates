@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 60,
-  "versionName": "1.0.59",
-  "notes": "Shorter decade labels, Rap by decade from the 80s to today, 501 artist videos added to rotation and 23 catalog corrections.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.59.apk",
-  "size": 2875044,
-  "sha256": "6bfea4b111a47cb684b50d2083f38683c0d8bcae64b8a8293bed9b3b8b3fea42"
+  "versionCode": 61,
+  "versionName": "1.0.60",
+  "notes": "111 additions, six artist channels, 2010s and festival art, animated A-Z, rotation, VEVO overlay filters, improved direct audio leveling and source quality selection.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.60.apk",
+  "size": 2881768,
+  "sha256": "8ad0d3dcb7bb3726d45c26d48ea05fd9bb8a14c276fdbb5b88f99c0d5500a8b1"
 }

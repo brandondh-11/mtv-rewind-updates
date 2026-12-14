@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 57,
-  "versionName": "1.0.56",
-  "notes": "Random All and Search now sit beside Favorites. YouTube end-card filtering applies across videos and preserves the original ending on both Pearl Jam tracks.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.56.apk",
-  "size": 2850797,
-  "sha256": "c4b568eacb7702675196ce1a2f9642e1c723c03a85e886dead224db696ede050"
+  "versionCode": 58,
+  "versionName": "1.0.57",
+  "notes": "Artist previews stay cached for faster scrolling. More distinct genre colors, smoother favorites, improved remote navigation and playback recovery.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.57.apk",
+  "size": 2853237,
+  "sha256": "17b981f2d34ff41ae081b9bb0741a1c40258eff92ba8421d85adfdc9d6d004bb"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 53,
-  "versionName": "1.0.52",
-  "notes": "Added 74 artist channels and 515 videos, including 10 additions to Rock Block. Browse 785 artists including Faith No More, Sonic Youth, The Roots and Turnpike Troubadours.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.52.apk",
-  "size": 2834469,
-  "sha256": "8484b95df434fcebe10253a367c36a2fc252765a4942981cc9d0f6fdf68a9d36"
+  "versionCode": 54,
+  "versionName": "1.0.53",
+  "notes": "Added 282 videos across 225 artist channels. TV navigation starts on A. Press Left to open the first artist under the selected letter. Improved end-card filtering and added automatic audio leveling for supported videos.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.53.apk",
+  "size": 2855160,
+  "sha256": "963e6fc2797ebd58c6a23c5c72c0e8858558041454e7c40f60c205793172aa4e"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 68,
-  "versionName": "1.0.67",
-  "notes": "Custom photo covers for all 822 artists, new channel and festival art, a larger tablet Spotlight, and a cleaner header with automatic 30-second rotation.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.67.apk",
-  "size": 12091173,
-  "sha256": "ef6fd98679bb83e012e0004d641080654d0f08ea00e26f5e3363979c11a67022"
+  "versionCode": 69,
+  "versionName": "1.0.68",
+  "notes": "Photo artist cards, vintage channel logos, a cleaner player header and stronger end-card filtering.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.68.apk",
+  "size": 12220085,
+  "sha256": "df484144786262ad7b0c78bfa3c9d18e5983fa4fd9c1e7f4fbf8f4ce22258ec9"
 }

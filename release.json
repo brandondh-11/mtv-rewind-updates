@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 65,
-  "versionName": "1.0.64",
-  "notes": "Compact Spotlight rotates every 30 seconds. Play featured videos, browse full lists, and explore static artwork for all 822 artists. Smaller navigation and channel cards.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.64.apk",
-  "size": 11016610,
-  "sha256": "c025f7d9a5623070631ca84bce32ed581892ddc35c34e40821ae841fa0ff8c07"
+  "versionCode": 66,
+  "versionName": "1.0.65",
+  "notes": "Static channel artwork, less background work, faster artist browsing and TV navigation, more reliable playback, settings and Favorites.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.65.apk",
+  "size": 11470588,
+  "sha256": "7fc155513abcb98e51966fb56a1dc66231bef5b06ae361239b4e4d677d5cc9c6"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 70,
-  "versionName": "1.0.69",
-  "notes": "Smoother remote navigation, faster channel and artist browsing, more reliable favorites, search, settings and playback controls.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.69.apk",
-  "size": 12223416,
-  "sha256": "abbb3617b6d91ccea364ea377449d920410ae6857cd98e5f36867d319fc6f951"
+  "versionCode": 71,
+  "versionName": "1.0.70",
+  "notes": "New A-Z microphone cover. Artist Channels now shows five cards per TV row, larger names, genre labels on the left and video counts on the photo. Each card is one focus target. Use Menu or touch and hold to save an artist.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.70.apk",
+  "size": 12243517,
+  "sha256": "b0c28f39f4a31b1fb4751cca09bc987411a013c2ed89423b2ea42fe831abd187"
 }

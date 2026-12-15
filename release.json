@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 62,
-  "versionName": "1.0.61",
-  "notes": "Live TV guide and channel surfing, custom mixes, editable Home, new artist and player controls, signed catalog updates, album and voice search.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.61.apk",
-  "size": 2894224,
-  "sha256": "509e80f3d2f5e13f7cbf699ad8877a88aba9ada170561d7654e4fb1aa0c5ffdc"
+  "versionCode": 63,
+  "versionName": "1.0.62",
+  "notes": "Animated spotlight and channel art, By decade, Build beside Favorites, and One-Hit Wonders in Channels. Hold OK to move, use arrows, then OK to save. Touch and hold to drag. Artist A-Z opens on A. Removed Live TV.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.62.apk",
+  "size": 3218449,
+  "sha256": "87b0e4f805165f34cee0f9b8368e4659210630fb9b68bd477d5fdd24dcde7997"
 }

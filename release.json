@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 67,
-  "versionName": "1.0.66",
-  "notes": "Startup recovery for black screens. Load the smaller Android page first, keep artwork offline, and open Home if the intro stalls.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.66.apk",
-  "size": 11448288,
-  "sha256": "3dfacf517f4ef81c5cc0bb335415f60801fe8e8166fe2b2931c3876f479150f7"
+  "versionCode": 68,
+  "versionName": "1.0.67",
+  "notes": "Custom photo covers for all 822 artists, new channel and festival art, a larger tablet Spotlight, and a cleaner header with automatic 30-second rotation.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.67.apk",
+  "size": 12091173,
+  "sha256": "ef6fd98679bb83e012e0004d641080654d0f08ea00e26f5e3363979c11a67022"
 }

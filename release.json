@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 73,
-  "versionName": "1.0.72",
-  "notes": "New animated featured artist and channel header, Channel Guide, single-line artist names, Hip Hop labels and a 2 shortcut for 2Pac.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.72.apk",
-  "size": 12545229,
-  "sha256": "317387aa951825047194da6cca9ddd1ef43645913af19beff5cb295e616aa8a2"
+  "versionCode": 74,
+  "versionName": "1.0.73",
+  "notes": "Full-width features, new guide and Artists A-Z, genre channels in every decade, redesigned Specials, two Pearl Jam replacements and improved video screening.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.73.apk",
+  "size": 11091673,
+  "sha256": "ce231fdd4815d34f346267de27b90ac45910d6ec654d8461221042046914afe1"
 }

@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 72,
-  "versionName": "1.0.71",
-  "notes": "Artist names are now on the left and slightly smaller. Genres are larger and right-aligned on Artist Channels and in Favorites.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.71.apk",
-  "size": 12243511,
-  "sha256": "81b370a10ddf7c75a3a83f03ba59762af48abbd9252e9a688f89731222aa1d54"
+  "versionCode": 73,
+  "versionName": "1.0.72",
+  "notes": "New animated featured artist and channel header, Channel Guide, single-line artist names, Hip Hop labels and a 2 shortcut for 2Pac.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.72.apk",
+  "size": 12545229,
+  "sha256": "317387aa951825047194da6cca9ddd1ef43645913af19beff5cb295e616aa8a2"
 }

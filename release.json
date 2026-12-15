@@ -1,9 +1,9 @@
 {
   "packageName": "app.rewind.music",
-  "versionCode": 63,
-  "versionName": "1.0.62",
-  "notes": "Animated spotlight and channel art, By decade, Build beside Favorites, and One-Hit Wonders in Channels. Hold OK to move, use arrows, then OK to save. Touch and hold to drag. Artist A-Z opens on A. Removed Live TV.",
-  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.62.apk",
-  "size": 3218449,
-  "sha256": "87b0e4f805165f34cee0f9b8368e4659210630fb9b68bd477d5fdd24dcde7997"
+  "versionCode": 64,
+  "versionName": "1.0.63",
+  "notes": "Animated artwork for 822 artist channels, Specials, categories and Time Machine. Cassette, CD and click-wheel player designs by decade. Red Favorites heart.",
+  "url": "https://raw.githubusercontent.com/brandondh-11/mtv-rewind-updates/main/MTV-Rewind-1.0.63.apk",
+  "size": 3232441,
+  "sha256": "cd29b4a04c6ed91c1e0a869bb189403844fd2599d48920ec81019488ef345dd5"
 }
